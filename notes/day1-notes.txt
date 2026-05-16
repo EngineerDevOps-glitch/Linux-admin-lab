@@ -1,0 +1,33 @@
+Day 1 - Linux Admin Lab
+
+Completed:
+- Installed Ubuntu in VirtualBox
+- Created a Linux lab folder
+- Created GitHub project structure
+- Created notes, scripts, and screenshots folders
+- Initialized Git
+- Connected local lab to GitHub
+- Practiced basic Linux commands
+
+Commands practiced:
+- pwd
+- ls
+- mkdir
+- cd
+- touch
+- git init
+- git add
+- git commit
+- git remote add origin
+- git push
+
+Issues encountered:
+- GitHub authentication failed using password
+- Learned GitHub requires a Personal Access Token instead of a password
+- Remote repository conflict happened because GitHub repo already had a README
+
+Lessons learned:
+- Document while building
+- Git tracks project changes
+- GitHub stores the project online
+- Linux terminal is used to manage files, tools, and projects
